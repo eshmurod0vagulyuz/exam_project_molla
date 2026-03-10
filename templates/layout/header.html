@@ -1,0 +1,176 @@
+{% load static %}
+{% load i18n %}
+{% load my_tags %}
+<header class="header">
+    <div class="header-top">
+        <div class="container">
+            <div class="header-left">
+                <div class="header-dropdown">
+                    <a href="#">{% trans 'Usd' %}</a>
+                    <div class="header-menu">
+                        <ul>
+                            <li><a href="#">{% trans 'Eur' %}</a></li>
+                            <li><a href="#">{% trans 'Usd' %}</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="header-dropdown">
+                    {% get_current_language as LANGUAGE_CODE %}
+                    <a href="#">{{ LANGUAGE_CODE|upper }}</a>
+                    <div class="header-menu">
+                        <ul>
+                            {% get_available_languages as LANGUAGES %}
+                            {% get_language_info_list for LANGUAGES as languages_info %}
+                            {% for language in languages_info %}
+                            <li>
+                                <a href="{% get_full_path request.path language.code %}"
+                                   {% if language.code == LANGUAGE_CODE %}class="active" {% endif %}>
+                                    {{ language.name_local|capfirst }}
+                                </a>
+                            </li>
+                            {% endfor %}
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="header-right">
+                <ul class="top-menu">
+                    <li>
+                        <a href="#">{% trans 'Links' %}</a>
+                        <ul>
+                            <li><a href="tel:#"><i class="icon-phone"></i>{% trans 'Call' %}: +0123 456 789</a></li>
+                            <li><a href="#"><i class="icon-heart-o"></i>{% trans 'My Wishlist' %} <span>(3)</span></a>
+                            </li>
+                            <li><a href="{% url 'shared:about' %}">{% trans 'About Us' %}</a></li>
+                            <li><a href="{% url 'users:login' %}"><i class="icon-user"></i>{% trans 'Login' %}</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="header-middle sticky-header">
+        <div class="container">
+            <div class="header-left">
+                <button class="mobile-menu-toggler">
+                    <span class="sr-only">{% trans 'Toggle mobile menu' %}</span>
+                    <i class="icon-bars"></i>
+                </button>
+
+                <a href="{% url 'shared:home' %}" class="logo">
+                    <img src="{% static 'images/logo.png' %}" alt="Molla Logo" width="105" height="25">
+                </a>
+
+                <nav class="main-nav">
+                    <ul class="menu sf-arrows">
+                        {% url "shared:home" as home_url %}
+                        {% url "shared:contact" as contact_url %}
+                        {% url "products:product_list" as product_url %}
+                        {% url "blogs:blog_list" as blog_url %}
+
+                        <li {% if request.path == home_url %}class="megamenu-container active" {% endif %}>
+                            <a href="{% url 'shared:home' %}">{% trans 'Home' %}</a>
+                        </li>
+                        <li {% if request.path == product_url %}class="megamenu-container active" {% endif %}>
+                            <a href="{% url 'products:product_list' %}">{% trans 'Product' %}</a>
+                        </li>
+                        <li {% if request.path == blog_url %}class="megamenu-container active" {% endif %}>
+                            <a href="{% url 'blogs:blog_list' %}">{% trans 'Blog' %}</a>
+                        </li>
+                        <li {% if request.path == contact_url %}class="megamenu-container active" {% endif %}>
+                            <a href="{% url 'shared:contact' %}">{% trans 'Contact' %}</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="header-right">
+                <div class="header-search">
+                    <a href="#" class="search-toggle" role="button" title="{% trans 'Search' %}">
+                        <i class="icon-search"></i>
+                    </a>
+                    <form action="#" method="get">
+                        <div class="header-search-wrapper">
+                            <label for="q" class="sr-only">{% trans 'Search' %}</label>
+                            <input type="search" class="form-control" name="q" id="q"
+                                   placeholder="{% trans 'Search in...' %}" required>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="dropdown cart-dropdown">
+                    <a href="#" class="dropdown-toggle" role="button" data-toggle="dropdown"
+                       aria-haspopup="true" aria-expanded="false" data-display="static">
+                        <i class="icon-shopping-cart"></i>
+                        <span class="cart-count">2</span>
+                    </a>
+
+                    <div class="dropdown-menu dropdown-menu-right">
+                        <div class="dropdown-cart-products">
+                            <div class="product">
+                                <div class="product-cart-details">
+                                    <h4 class="product-title">
+                                        <a href="#">{% trans 'Beige knitted elastic runner shoes' %}</a>
+                                    </h4>
+                                    <span class="cart-product-info">
+                                        <span class="cart-product-qty">1</span>
+                                        x $84.00
+                                    </span>
+                                </div>
+                                <figure class="product-image-container">
+                                    <a href="#" class="product-image">
+                                        <img src="{% static 'images/products/cart/product-1.jpg' %}" alt="product">
+                                    </a>
+                                </figure>
+                                <a href="#" class="btn-remove" title="{% trans 'Remove Product' %}">
+                                    <i class="icon-close"></i>
+                                </a>
+                            </div>
+
+                            <div class="product">
+                                <div class="product-cart-details">
+                                    <h4 class="product-title">
+                                        <a href="#">{% trans 'Blue utility pinafore denim dress' %}</a>
+                                    </h4>
+                                    <span class="cart-product-info">
+                                        <span class="cart-product-qty">1</span>
+                                        x $76.00
+                                    </span>
+                                </div>
+                                <figure class="product-image-container">
+                                    <a href="#" class="product-image">
+                                        <img src="{% static 'images/products/cart/product-2.jpg' %}" alt="product">
+                                    </a>
+                                </figure>
+                                <a href="#" class="btn-remove" title="{% trans 'Remove Product' %}">
+                                    <i class="icon-close"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="dropdown-cart-total">
+                            <span>{% trans 'Total' %}</span>
+                            <span class="cart-total-price">$160.00</span>
+                        </div>
+
+                        <div class="dropdown-cart-action">
+                            <a href="#" class="btn btn-primary">{% trans 'View Cart' %}</a>
+                            <a href="#" class="btn btn-outline-primary-2">
+                                <span>{% trans 'Checkout' %}</span>
+                                <i class="icon-long-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+{% if messages %}
+<div style="margin-top: 20px;" class="alert alert-info" role="alert">
+    {% for message in messages %} <p>{{ message }}</p>{% endfor %}
+</div>
+{% endif %}

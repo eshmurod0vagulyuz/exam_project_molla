@@ -1,0 +1,309 @@
+{% extends 'layout/base.html' %}
+{% load static %}
+{% load i18n %}
+{% block class %} class="page-wrapper" {% endblock %}
+{% block content %}
+<main class="main">
+    <div class="page-header text-center" style="background-image: url('{% static 'images/page-header-bg.jpg' %}')">
+        <div class="container">
+            <h1 class="page-title">{% trans 'List' %}<span>{% trans 'Shop' %}</span></h1>
+        </div>
+    </div>
+
+    <nav aria-label="breadcrumb" class="breadcrumb-nav mb-2">
+        <div class="container">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="{% url 'shared:home' %}">{% trans 'Home' %}</a></li>
+                <li class="breadcrumb-item"><a href="{% url 'products:product_list' %}">{% trans 'Shop' %}</a></li>
+                <li class="breadcrumb-item active" aria-current="page">{% trans 'List' %}</li>
+            </ol>
+        </div>
+    </nav>
+
+    <div class="page-content">
+        <div class="container">
+            <form method="GET" id="filter-form">
+            <div class="row">
+                <div class="col-lg-9">
+                    <div class="toolbox">
+                        <div class="toolbox-left">
+                            <div class="toolbox-info">
+                                {% trans 'Showing' %} <span>{{ products|length }}</span> {% trans 'Products' %}
+                            </div>
+                        </div>
+                        <div class="toolbox-right">
+                            <div class="toolbox-sort">
+                                <label for="sortby">{% trans 'Sort by' %}:</label>
+                                <div class="select-custom">
+                                    <select name="sortby" id="sortby" class="form-control">
+                                        <option value="popularity" selected>{% trans 'Most Popular' %}</option>
+                                        <option value="rating">{% trans 'Most Rated' %}</option>
+                                        <option value="date">{% trans 'Date' %}</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="toolbox-layout">
+                                <a href="{% url 'products:product_list' %}" class="btn-layout active">
+                                    <svg width="16" height="10">
+                                        <rect x="0" y="0" width="4" height="4" />
+                                        <rect x="6" y="0" width="10" height="4" />
+                                        <rect x="0" y="6" width="4" height="4" />
+                                        <rect x="6" y="6" width="10" height="4" />
+                                    </svg>
+                                </a>
+                                <a href="#" class="btn-layout">
+                                    <svg width="10" height="10">
+                                        <rect x="0" y="0" width="4" height="4" />
+                                        <rect x="6" y="0" width="4" height="4" />
+                                        <rect x="0" y="6" width="4" height="4" />
+                                        <rect x="6" y="6" width="4" height="4" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="products mb-3">
+                        {% for product in products %}
+                        <div class="product product-list">
+                            <div class="row">
+                                <div class="col-6 col-lg-3">
+                                    <figure class="product-media">
+                                        {% if product.status == 'AVAILABLE' %}
+                                        <span class="product-label label-new">{% trans 'New' %}</span>
+                                        {% elif product.status == 'OUT_OF_STOCK' %}
+                                        <span class="product-label label-out">{% trans 'Out of Stock' %}</span>
+                                        {% endif %}
+                                        <a href="{% url 'products:product_detail' product.id %}">
+                                            {% if product.image %}
+                                            <img src="{{ product.image.url }}" alt="{{ product.title }}" class="product-image">
+                                            {% else %}
+                                            <img src="{% static 'images/products/product-1.jpg' %}" alt="{{ product.title }}" class="product-image">
+                                            {% endif %}
+                                        </a>
+                                    </figure>
+                                </div>
+
+                                <div class="col-6 col-lg-3 order-lg-last">
+                                    <div class="product-list-action">
+                                        <div class="product-price">
+                                            {% if product.discount_uzs %}
+                                            <span class="new-price">{{ product.discount_uzs }} UZS</span>
+                                            <span class="old-price">{{ product.price_uzs }} UZS</span>
+                                            {% else %}
+                                            <span>{{ product.price_uzs }} UZS</span>
+                                            {% endif %}
+                                        </div>
+                                        <div class="product-action">
+                                            <a href="{% url 'products:product_detail' product.id %}" class="btn-product btn-quickview" title="Quick view"><span>{% trans 'quick view' %}</span></a>
+                                            <a href="#" class="btn-product btn-compare" title="Compare"><span>{% trans 'compare' %}</span></a>
+                                        </div>
+                                        <a href="#" class="btn-product btn-cart {% if product.status == 'OUT_OF_STOCK' %}disabled{% endif %}">
+                                            <span>{% trans 'add to cart' %}</span>
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-6">
+                                    <div class="product-body product-action-inner">
+                                        <a href="#" class="btn-product btn-wishlist" title="Add to wishlist"><span>{% trans 'add to wishlist' %}</span></a>
+                                        <div class="product-cat">
+                                            {% for category in product.categories.all %}
+                                            <a href="#">{{ category.title }}</a>{% if not forloop.last %}, {% endif %}
+                                            {% endfor %}
+                                        </div>
+                                        <h3 class="product-title">
+                                            <a href="{% url 'products:product_detail' product.id %}">{{ product.title }}</a>
+                                        </h3>
+                                        <div class="product-content">
+                                            <p>{{ product.short_description }}</p>
+                                        </div>
+                                        {% if product.color.all %}
+                                        <div class="product-nav product-nav-dots">
+                                            {% for color in product.color.all %}
+                                            <a href="#" style="background: {{ color.hex_code }};" title="{{ color.title }}">
+                                                <span class="sr-only">{{ color.title }}</span>
+                                            </a>
+                                            {% endfor %}
+                                        </div>
+                                        {% endif %}
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        {% empty %}
+                        <p class="text-center py-4">{% trans 'No products found.' %}</p>
+                        {% endfor %}
+                    </div>
+
+                    <nav aria-label="Page navigation">
+                        <ul class="pagination">
+                            <li class="page-item disabled">
+                                <a class="page-link page-link-prev" href="#" aria-label="Previous" tabindex="-1" aria-disabled="true">
+                                    <span aria-hidden="true"><i class="icon-long-arrow-left"></i></span>{% trans 'Prev' %}
+                                </a>
+                            </li>
+                            <li class="page-item active" aria-current="page"><a class="page-link" href="#">1</a></li>
+                            <li class="page-item"><a class="page-link" href="#">2</a></li>
+                            <li class="page-item">
+                                <a class="page-link page-link-next" href="#" aria-label="Next">
+                                    {% trans 'Next' %} <span aria-hidden="true"><i class="icon-long-arrow-right"></i></span>
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div><!-- End .col-lg-9 -->
+
+                <aside class="col-lg-3 order-lg-first">
+                    <div class="sidebar sidebar-shop">
+
+                        <div class="widget widget-clean">
+                            <label>{% trans 'Filters' %}:</label>
+                            <a href="{% url 'products:product_list' %}" class="sidebar-filter-clear">{% trans 'Clean All' %}</a>
+                        </div>
+
+                        <!-- Category -->
+                        <div class="widget widget-collapsible">
+                            <h3 class="widget-title">
+                                <a data-toggle="collapse" href="#widget-1" role="button" aria-expanded="true" aria-controls="widget-1">
+                                    {% trans 'Category' %}
+                                </a>
+                            </h3>
+                            <div class="collapse show" id="widget-1">
+                                <div class="widget-body">
+                                    <div class="filter-items filter-items-count">
+                                        {% for category in categories %}
+                                        <div class="filter-item">
+                                            <div class="custom-control custom-checkbox">
+                                                <input type="checkbox"
+                                                       class="custom-control-input"
+                                                       id="cat-{{ category.id }}"
+                                                       name="category"
+                                                       value="{{ category.id }}"
+                                                       {% if category.id|stringformat:"s" in selected_categories %}checked{% endif %}
+                                                       onchange="document.getElementById('filter-form').submit()">
+                                                <label class="custom-control-label" for="cat-{{ category.id }}">{{ category.title }}</label>
+                                            </div>
+                                            <span class="item-count">{{ category.product_count }}</span>
+                                        </div>
+                                        {% endfor %}
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Size -->
+                        <div class="widget widget-collapsible">
+                            <h3 class="widget-title">
+                                <a data-toggle="collapse" href="#widget-2" role="button" aria-expanded="true" aria-controls="widget-2">
+                                    {% trans 'Size' %}
+                                </a>
+                            </h3>
+                            <div class="collapse show" id="widget-2">
+                                <div class="widget-body">
+                                    <div class="filter-items">
+                                        {% for size in sizes %}
+                                        <div class="filter-item">
+                                            <div class="custom-control custom-checkbox">
+                                                <input type="checkbox"
+                                                       class="custom-control-input"
+                                                       id="size-{{ size.id }}"
+                                                       name="size"
+                                                       value="{{ size.id }}"
+                                                       {% if size.id|stringformat:"s" in selected_sizes %}checked{% endif %}
+                                                       onchange="document.getElementById('filter-form').submit()">
+                                                <label class="custom-control-label" for="size-{{ size.id }}">{{ size.title }}</label>
+                                            </div>
+                                        </div>
+                                        {% endfor %}
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Colour -->
+                        <div class="widget widget-collapsible">
+                            <h3 class="widget-title">
+                                <a data-toggle="collapse" href="#widget-3" role="button" aria-expanded="true" aria-controls="widget-3">
+                                    {% trans 'Colour' %}
+                                </a>
+                            </h3>
+                            <div class="collapse show" id="widget-3">
+                                <div class="widget-body">
+                                    <div class="filter-colors">
+                                        {% for color in colors %}
+                                        <input type="checkbox"
+                                               name="color"
+                                               value="{{ color.id }}"
+                                               id="color-{{ color.id }}"
+                                               {% if color.id|stringformat:"s" in selected_colors %}checked{% endif %}
+                                               onchange="document.getElementById('filter-form').submit()"
+                                               style="display:none;">
+                                        <label for="color-{{ color.id }}"
+                                               style="background: {{ color.hex_code }}; width:20px; height:20px; border-radius:50%; display:inline-block; cursor:pointer; margin:2px; {% if color.id|stringformat:"s" in selected_colors %}outline: 2px solid #333;{% endif %}"
+                                               title="{{ color.title }}">
+                                        </label>
+                                        {% endfor %}
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Brand -->
+                        <div class="widget widget-collapsible">
+                            <h3 class="widget-title">
+                                <a data-toggle="collapse" href="#widget-4" role="button" aria-expanded="true" aria-controls="widget-4">
+                                    {% trans 'Brand' %}
+                                </a>
+                            </h3>
+                            <div class="collapse show" id="widget-4">
+                                <div class="widget-body">
+                                    <div class="filter-items">
+                                        {% for brand in brands %}
+                                        <div class="filter-item">
+                                            <div class="custom-control custom-checkbox">
+                                                <input type="checkbox"
+                                                       class="custom-control-input"
+                                                       id="brand-{{ brand.id }}"
+                                                       name="brand"
+                                                       value="{{ brand.id }}"
+                                                       {% if brand.id|stringformat:"s" in selected_brands %}checked{% endif %}
+                                                       onchange="document.getElementById('filter-form').submit()">
+                                                <label class="custom-control-label" for="brand-{{ brand.id }}">{{ brand.title }}</label>
+                                            </div>
+                                        </div>
+                                        {% endfor %}
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Price -->
+                        <div class="widget widget-collapsible">
+                            <h3 class="widget-title">
+                                <a data-toggle="collapse" href="#widget-5" role="button" aria-expanded="true" aria-controls="widget-5">
+                                    {% trans 'Price' %}
+                                </a>
+                            </h3>
+                            <div class="collapse show" id="widget-5">
+                                <div class="widget-body">
+                                    <div class="filter-price">
+                                        <div class="filter-price-text">
+                                            {% trans 'Price Range' %}:
+                                            <span id="filter-price-range"></span>
+                                        </div>
+                                        <div id="price-slider"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </aside>
+
+            </div><!-- End .row -->
+            </form>
+        </div>
+    </div>
+</main>
+{% endblock %}

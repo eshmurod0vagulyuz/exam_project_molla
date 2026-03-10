@@ -1,0 +1,171 @@
+{% extends 'layout/base.html' %}
+{% load static %}
+{% load i18n %}
+{% block title %}Blog{% endblock %}
+{% block class %} class="page-wrapper" {% endblock %}
+{% block content %}
+<main class="main">
+    <div class="page-header text-center" style="background-image: url('{% static 'images/page-header-bg.jpg' %}')">
+        <div class="container">
+            <h1 class="page-title">{% trans "Blog Listing" %}<span>{% trans 'Blog' %}</span></h1>
+        </div><!-- End .container -->
+    </div><!-- End .page-header -->
+    <nav aria-label="breadcrumb" class="breadcrumb-nav mb-3">
+        <div class="container">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="{% url 'shared:home' %}">{% trans 'Home' %}</a></li>
+                <li class="breadcrumb-item"><a href="{% url 'blogs:blog_list' %}">{% trans 'Blog' %}</a></li>
+                <li class="breadcrumb-item active" aria-current="page">{% trans 'Listing' %}</li>
+            </ol>
+        </div><!-- End .container -->
+    </nav><!-- End .breadcrumb-nav -->
+
+    <div class="page-content">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-9">
+                    {% for blog in blogs %}
+                    <article class="entry entry-list">
+                        <div class="row align-items-center">
+                            <div class="col-md-5">
+                                <figure class="entry-media">
+                                    <a href="{% url 'blogs:blog_detail' blog.id %}">
+                                        <img src="{{ blog.image.url }}" alt="image desc">
+                                    </a>
+                                </figure><!-- End .entry-media -->
+                            </div><!-- End .col-md-5 -->
+
+                            <div class="col-md-7">
+                                <div class="entry-body">
+                                    <div class="entry-meta">
+                                        {% for author in blog.authors.all %}
+                                        <span class="entry-author">
+                                                    {% trans 'by' %} <a href="#">{{ author.full_name }}</a>
+                                                </span>
+                                        {% endfor %}
+                                        <span class="meta-separator">|</span>
+                                        <a href="#">{{ blog.created_at | timesince }} {% trans 'minitunes ago' %}</a>
+                                        <span class="meta-separator">|</span>
+                                        <a href="#">2 {% trans 'Comments' %}</a>
+                                    </div><!-- End .entry-meta -->
+
+                                    <h2 class="entry-title">
+                                        <a href="{% url 'blogs:blog_detail' blog.id %}">{{ blog.title }}</a>
+                                    </h2><!-- End .entry-title -->
+                                    {% for category in blog.categories.all %}
+                                    <div class="entry-cats">
+                                        {% trans 'in' %} <a href="#">{{ category.title }}</a>,
+                                    </div><!-- End .entry-cats -->
+                                    {% endfor %}
+
+                                    <div class="entry-content">
+                                        <p>{{ blog.short_description }}</p>
+                                        <a href="{% url 'blogs:blog_detail' blog.id %}" class="read-more">
+                                            Continue Reading</a>
+                                    </div><!-- End .entry-content -->
+                                </div><!-- End .entry-body -->
+                            </div><!-- End .col-md-7 -->
+                        </div><!-- End .row -->
+                    </article><!-- End .entry -->
+                    {% endfor %}
+
+
+                    <nav aria-label="Page navigation">
+                        <ul class="pagination">
+                            <li class="page-item disabled">
+                                <a class="page-link page-link-prev" href="#" aria-label="Previous" tabindex="-1"
+                                   aria-disabled="true">
+                                    <span aria-hidden="true"><i class="icon-long-arrow-left"></i></span>Prev
+                                </a>
+                            </li>
+                            <li class="page-item active" aria-current="page"><a class="page-link" href="#">1</a></li>
+                            <li class="page-item"><a class="page-link" href="#">2</a></li>
+                            <li class="page-item">
+                                <a class="page-link page-link-next" href="#" aria-label="Next">
+                                    Next <span aria-hidden="true"><i class="icon-long-arrow-right"></i></span>
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div><!-- End .col-lg-9 -->
+
+                <aside class="col-lg-3">
+                    <div class="sidebar">
+                        <div class="widget widget-search">
+                            <h3 class="widget-title">Search</h3><!-- End .widget-title -->
+
+                            <form action="#">
+                                <label for="ws" class="sr-only">Search in blog</label>
+                                <input type="search" class="form-control" name="ws" id="ws" placeholder="Search in blog"
+                                       required>
+                                <button type="submit" class="btn"><i class="icon-search"></i><span class="sr-only">Search</span>
+                                </button>
+                            </form>
+                        </div><!-- End .widget -->
+
+                        <div class="widget widget-cats">
+                            <h3 class="widget-title">{% trans 'Categories' %}</h3><!-- End .widget-title -->
+                            {% for category in categories %}
+                            <ul>
+                                <li>
+                                    <a href="?category={{ category.id }}"
+                                       {% if selected_category == category.id|stringformat:"s" %}class="active"{%endif%}>
+                                    {{ category.title }}<span>{{ category.blog_count }}</span>
+                                    </a>
+                                </li>
+                            </ul>
+                            {% endfor %}
+                        </div><!-- End .widget -->
+
+                        <div class="widget">
+                            <h3 class="widget-title">{% trans 'Popular Posts' %}</h3><!-- End .widget-title -->
+
+                            <ul class="posts-list">
+                                {% for blog_popular in popular_posts %}
+                                <li>
+                                    <figure>
+                                        <a href="#">
+                                            <img src="{{ blog_popular.image.url }}" alt="post">
+                                        </a>
+                                    </figure>
+
+                                    <div>
+                                        <span>{{ blog_popular.created_at |date:"M d, Y" }}</span>
+                                        <h4><a href="{% url 'blogs:blog_detail' blog_popular.id %}">
+                                            {{ blog_popular.title }}
+                                        </a></h4>
+                                    </div>
+                                </li>
+                                {% endfor %}
+                            </ul><!-- End .posts-list -->
+                        </div><!-- End .widget -->
+
+                        <div class="widget widget-banner-sidebar">
+                            <div class="banner-sidebar-title">ad box 280 x 280</div><!-- End .ad-title -->
+
+                            <div class="banner-sidebar banner-overlay">
+                                <a href="#">
+                                    <img src="{% static 'images/blog/sidebar/banner.jpg' %}" alt="banner">
+                                </a>
+                            </div><!-- End .banner-ad -->
+                        </div><!-- End .widget -->
+
+                        <div class="widget">
+                            <h3 class="widget-title">{% trans 'Browse Tags' %}</h3>
+
+                            <div class="tagcloud">
+                                {% for tag in tags %}
+                                <a href="?tag={{ tag.id }}"
+                                   {% if selected_tag == tag.id|stringformat:"s" %}class="active"{% endif %}>
+                                {{ tag.title }}
+                                </a>
+                                {% endfor %}
+                            </div>
+                        </div>
+                    </div><!-- End .sidebar -->
+                </aside><!-- End .col-lg-3 -->
+            </div><!-- End .row -->
+        </div><!-- End .container -->
+    </div><!-- End .page-content -->
+</main><!-- End .main -->
+{% endblock %}

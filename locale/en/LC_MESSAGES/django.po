@@ -1,0 +1,1368 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-03-09 11:33+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: blogs/apps.py:6 blogs/models.py:137
+msgid "blogs"
+msgstr ""
+
+#: blogs/models.py:8 blogs/models.py:22 blogs/models.py:76
+#: products/models.py:10 products/models.py:30 products/models.py:50
+#: products/models.py:79 products/models.py:106 products/models.py:138
+#: shared/models.py:16
+msgid "Title"
+msgstr ""
+
+#: blogs/models.py:10 blogs/models.py:24 blogs/models.py:55
+#: products/models.py:15 products/models.py:35 products/models.py:64
+#: shared/models.py:38
+msgid "Is Active"
+msgstr ""
+
+#: blogs/models.py:17
+msgid "blog_category"
+msgstr ""
+
+#: blogs/models.py:18
+msgid "blog_categories"
+msgstr ""
+
+#: blogs/models.py:31
+msgid "blog Tag"
+msgstr ""
+
+#: blogs/models.py:32
+msgid "Blog Tags"
+msgstr ""
+
+#: blogs/models.py:38 shared/models.py:53 shared/models.py:87
+#: users/models.py:31
+msgid "Full name"
+msgstr ""
+
+#: blogs/models.py:43 blogs/models.py:84 blogs/models.py:141
+#: products/models.py:269 shared/models.py:24 shared/models.py:92
+msgid "Image"
+msgstr ""
+
+#: blogs/models.py:47 shared/models.py:100
+msgid "Profession"
+msgstr ""
+
+#: blogs/models.py:63
+msgid "blog Author"
+msgstr ""
+
+#: blogs/models.py:64
+msgid "Blog Authors"
+msgstr ""
+
+#: blogs/models.py:68
+msgid "Published"
+msgstr ""
+
+#: blogs/models.py:69
+msgid "Draft"
+msgstr ""
+
+#: blogs/models.py:70
+msgid "Deleted"
+msgstr ""
+
+#: blogs/models.py:80 products/models.py:145
+msgid "Short description"
+msgstr ""
+
+#: blogs/models.py:87 products/models.py:148
+msgid "Long description"
+msgstr ""
+
+#: blogs/models.py:91
+msgid "Quote"
+msgstr ""
+
+#: blogs/models.py:99 products/models.py:193
+#: templates/blogs/blog-detail.html:177 templates/blogs/blog-list.html:107
+msgid "Categories"
+msgstr ""
+
+#: blogs/models.py:104 products/models.py:198
+#: templates/blogs/blog-detail.html:69
+msgid "Tags"
+msgstr ""
+
+#: blogs/models.py:109
+msgid "Authors"
+msgstr ""
+
+#: blogs/models.py:116 products/models.py:187
+msgid "Status"
+msgstr ""
+
+#: blogs/models.py:120 products/models.py:116 products/models.py:219
+#: shared/models.py:104 users/models.py:36
+msgid "Is active"
+msgstr ""
+
+#: blogs/models.py:128 templates/blogs/blog-detail.html:16
+#: templates/blogs/blog-list.html:10 templates/blogs/blog-list.html:17
+#: templates/layout/header.html:81
+msgid "Blog"
+msgstr ""
+
+#: blogs/models.py:129
+msgid "Blogs"
+msgstr ""
+
+#: blogs/models.py:145 products/models.py:273
+msgid "Is primary"
+msgstr ""
+
+#: blogs/models.py:146 products/models.py:274
+msgid "Mark as primary gallery image"
+msgstr ""
+
+#: blogs/models.py:151 products/models.py:279
+msgid "Alt text"
+msgstr ""
+
+#: blogs/models.py:155 products/models.py:283
+msgid "Order"
+msgstr ""
+
+#: blogs/models.py:163
+msgid "Blog image"
+msgstr ""
+
+#: blogs/models.py:164
+msgid "Blog images"
+msgstr ""
+
+#: products/apps.py:7 templates/products/product_detail.html:11
+#: templates/products/product_list.html:31
+msgid "Products"
+msgstr ""
+
+#: products/models.py:23
+msgid "Product category"
+msgstr ""
+
+#: products/models.py:24
+msgid "Product categories"
+msgstr ""
+
+#: products/models.py:43
+msgid "Product tag"
+msgstr ""
+
+#: products/models.py:44
+msgid "Product tags"
+msgstr ""
+
+#: products/models.py:55 templates/products/checkout.html:54
+msgid "Country"
+msgstr ""
+
+#: products/models.py:59 shared/models.py:96
+#: templates/products/product_detail.html:129
+msgid "Description"
+msgstr ""
+
+#: products/models.py:72
+msgid "Product brand"
+msgstr ""
+
+#: products/models.py:73
+msgid "Product brands"
+msgstr ""
+
+#: products/models.py:80
+msgid "e.g. Walnut Brown, Oak Natural"
+msgstr ""
+
+#: products/models.py:85
+msgid "HEX code"
+msgstr ""
+
+#: products/models.py:86
+msgid "e.g. #8B4513"
+msgstr ""
+
+#: products/models.py:94
+msgid "Product color"
+msgstr ""
+
+#: products/models.py:95
+msgid "Product colors"
+msgstr ""
+
+#: products/models.py:99
+msgid "Clothing"
+msgstr ""
+
+#: products/models.py:100
+msgid "Shoes"
+msgstr ""
+
+#: products/models.py:112
+msgid "Size type"
+msgstr ""
+
+#: products/models.py:124
+msgid "Product size"
+msgstr ""
+
+#: products/models.py:125
+msgid "Product sizes"
+msgstr ""
+
+#: products/models.py:129
+msgid "Available"
+msgstr ""
+
+#: products/models.py:130 templates/products/wishlist.html:106
+msgid "Out of stock"
+msgstr ""
+
+#: products/models.py:131
+msgid "Discontinued"
+msgstr ""
+
+#: products/models.py:132
+msgid "Coming soon"
+msgstr ""
+
+#: products/models.py:153
+msgid "Price UZS"
+msgstr ""
+
+#: products/models.py:158
+msgid "Price USD"
+msgstr ""
+
+#: products/models.py:163
+msgid "Price RUB"
+msgstr ""
+
+#: products/models.py:169
+msgid "Discount UZS"
+msgstr ""
+
+#: products/models.py:175
+msgid "Discount USD"
+msgstr ""
+
+#: products/models.py:181
+msgid "Discount RUB"
+msgstr ""
+
+#: products/models.py:204
+msgid "Brands"
+msgstr ""
+
+#: products/models.py:209
+msgid "Colors"
+msgstr ""
+
+#: products/models.py:214
+msgid "Sizes"
+msgstr ""
+
+#: products/models.py:227
+msgid "product"
+msgstr ""
+
+#: products/models.py:228
+msgid "products"
+msgstr ""
+
+#: products/models.py:236 products/models.py:265
+#: templates/layout/header.html:78 templates/products/cart.html:31
+#: templates/products/checkout.html:108 templates/products/wishlist.html:28
+msgid "Product"
+msgstr ""
+
+#: products/models.py:242 templates/products/product_detail.html:74
+msgid "Color"
+msgstr ""
+
+#: products/models.py:246 templates/products/cart.html:33
+msgid "Quantity"
+msgstr ""
+
+#: products/models.py:247
+msgid "Stock quantity for this color"
+msgstr ""
+
+#: products/models.py:255
+msgid "Product color quantity"
+msgstr ""
+
+#: products/models.py:256
+msgid "Product color quantities"
+msgstr ""
+
+#: products/models.py:291 templates/products/cart.html:44
+#: templates/products/cart.html:68 templates/products/wishlist.html:41
+#: templates/products/wishlist.html:73 templates/products/wishlist.html:97
+msgid "Product image"
+msgstr ""
+
+#: products/models.py:292
+msgid "Product images"
+msgstr ""
+
+#: shared/apps.py:6
+msgid "Shared"
+msgstr ""
+
+#: shared/forms.py:13
+msgid "Full name is required"
+msgstr ""
+
+#: shared/forms.py:16 users/models.py:11
+msgid "Email is required"
+msgstr ""
+
+#: shared/forms.py:17
+msgid "Enter a valid email address"
+msgstr ""
+
+#: shared/forms.py:26
+msgid "The word 'hello' is not allowed inside the message."
+msgstr ""
+
+#: shared/models.py:20
+msgid "Info"
+msgstr ""
+
+#: shared/models.py:33
+msgid "Is Main"
+msgstr ""
+
+#: shared/models.py:46
+msgid "Banner"
+msgstr ""
+
+#: shared/models.py:47
+msgid "Banners"
+msgstr ""
+
+#: shared/models.py:56 templates/shared/contact.html:79
+#: templates/shared/contact.html:80
+msgid "Email"
+msgstr ""
+
+#: shared/models.py:60
+msgid "Phone number"
+msgstr ""
+
+#: shared/models.py:64 templates/shared/contact.html:90
+#: templates/shared/contact.html:91
+msgid "Subject"
+msgstr ""
+
+#: shared/models.py:67 templates/shared/contact.html:95
+#: templates/shared/contact.html:96
+msgid "Message"
+msgstr ""
+
+#: shared/models.py:72
+msgid "Is read"
+msgstr ""
+
+#: shared/models.py:80 templates/layout/header.html:84
+msgid "Contact"
+msgstr ""
+
+#: shared/models.py:81
+msgid "Contacts"
+msgstr ""
+
+#: shared/models.py:112
+msgid "About"
+msgstr ""
+
+#: shared/models.py:113
+msgid "Abouts"
+msgstr ""
+
+#: shared/views.py:35
+msgid "Successfully sent to the admin, thanks for your attention."
+msgstr ""
+
+#: templates/blogs/blog-detail.html:8
+msgid "Single Post"
+msgstr ""
+
+#: templates/blogs/blog-detail.html:15 templates/blogs/blog-list.html:16
+#: templates/layout/header.html:75 templates/products/cart.html:16
+#: templates/products/checkout.html:16
+#: templates/products/product_detail.html:10
+#: templates/products/product_list.html:16 templates/products/wishlist.html:16
+#: templates/shared/about.html:10 templates/shared/contact.html:10
+#: templates/users/faq.html:16 templates/users/login.html:10
+msgid "Home"
+msgstr ""
+
+#: templates/blogs/blog-detail.html:38 templates/blogs/blog-list.html:43
+msgid "by"
+msgstr ""
+
+#: templates/blogs/blog-detail.html:49 templates/blogs/blog-detail.html:150
+#: templates/blogs/blog-list.html:57
+msgid "in"
+msgstr ""
+
+#: templates/blogs/blog-detail.html:77
+msgid "Share this post"
+msgstr ""
+
+#: templates/blogs/blog-detail.html:118
+msgid "Related Posts"
+msgstr ""
+
+#: templates/blogs/blog-detail.html:168 templates/blogs/blog-detail.html:172
+#: templates/layout/header.html:92 templates/layout/header.html:97
+msgid "Search"
+msgstr ""
+
+#: templates/blogs/blog-detail.html:170 templates/blogs/blog-detail.html:171
+msgid "Search in blog"
+msgstr ""
+
+#: templates/blogs/blog-detail.html:190 templates/blogs/blog-list.html:121
+msgid "Popular Posts"
+msgstr ""
+
+#: templates/blogs/blog-list.html:10
+msgid "Blog Listing"
+msgstr ""
+
+#: templates/blogs/blog-list.html:18
+msgid "Listing"
+msgstr ""
+
+#: templates/blogs/blog-list.html:47
+msgid "minitunes ago"
+msgstr ""
+
+#: templates/blogs/blog-list.html:49
+msgid "Comments"
+msgstr ""
+
+#: templates/blogs/blog-list.html:154
+msgid "Browse Tags"
+msgstr ""
+
+#: templates/layout/header.html:9 templates/layout/header.html:13
+msgid "Usd"
+msgstr ""
+
+#: templates/layout/header.html:12
+msgid "Eur"
+msgstr ""
+
+#: templates/layout/header.html:41
+msgid "Links"
+msgstr ""
+
+#: templates/layout/header.html:43
+msgid "Call"
+msgstr ""
+
+#: templates/layout/header.html:44
+msgid "My Wishlist"
+msgstr ""
+
+#: templates/layout/header.html:46
+msgid "About Us"
+msgstr ""
+
+#: templates/layout/header.html:47 templates/users/login.html:12
+msgid "Login"
+msgstr ""
+
+#: templates/layout/header.html:59
+msgid "Toggle mobile menu"
+msgstr ""
+
+#: templates/layout/header.html:99
+msgid "Search in..."
+msgstr ""
+
+#: templates/layout/header.html:116 templates/products/cart.html:48
+#: templates/products/checkout.html:114 templates/products/wishlist.html:45
+msgid "Beige knitted elastic runner shoes"
+msgstr ""
+
+#: templates/layout/header.html:128 templates/layout/header.html:148
+msgid "Remove Product"
+msgstr ""
+
+#: templates/layout/header.html:136 templates/products/cart.html:72
+#: templates/products/checkout.html:118 templates/products/wishlist.html:77
+msgid "Blue utility pinafore denim dress"
+msgstr ""
+
+#: templates/layout/header.html:155 templates/products/cart.html:34
+#: templates/products/cart.html:155 templates/products/checkout.html:109
+#: templates/products/checkout.html:130
+msgid "Total"
+msgstr ""
+
+#: templates/layout/header.html:160
+msgid "View Cart"
+msgstr ""
+
+#: templates/layout/header.html:162 templates/products/checkout.html:9
+#: templates/products/checkout.html:18
+msgid "Checkout"
+msgstr ""
+
+#: templates/products/cart.html:9 templates/products/cart.html:18
+msgid "Shopping Cart"
+msgstr ""
+
+#: templates/products/cart.html:9 templates/products/cart.html:17
+#: templates/products/checkout.html:9 templates/products/checkout.html:17
+#: templates/products/product_list.html:9
+#: templates/products/product_list.html:17 templates/products/wishlist.html:9
+#: templates/products/wishlist.html:17
+msgid "Shop"
+msgstr ""
+
+#: templates/products/cart.html:32 templates/products/product_list.html:285
+#: templates/products/wishlist.html:29
+msgid "Price"
+msgstr ""
+
+#: templates/products/cart.html:60 templates/products/cart.html:84
+#: templates/products/wishlist.html:65 templates/products/wishlist.html:89
+#: templates/products/wishlist.html:111
+msgid "Remove"
+msgstr ""
+
+#: templates/products/cart.html:94
+msgid "Coupon code"
+msgstr ""
+
+#: templates/products/cart.html:104
+msgid "UPDATE CART"
+msgstr ""
+
+#: templates/products/cart.html:111
+msgid "Cart Total"
+msgstr ""
+
+#: templates/products/cart.html:116 templates/products/checkout.html:122
+msgid "Subtotal"
+msgstr ""
+
+#: templates/products/cart.html:120 templates/products/checkout.html:126
+msgid "Shipping"
+msgstr ""
+
+#: templates/products/cart.html:127
+msgid "Free Shipping"
+msgstr ""
+
+#: templates/products/cart.html:136
+msgid "Standard"
+msgstr ""
+
+#: templates/products/cart.html:145
+msgid "Express"
+msgstr ""
+
+#: templates/products/cart.html:151
+msgid "Estimate for Your Country"
+msgstr ""
+
+#: templates/products/cart.html:151
+msgid "Change address"
+msgstr ""
+
+#: templates/products/cart.html:162
+msgid "PROCEED TO CHECKOUT"
+msgstr ""
+
+#: templates/products/cart.html:167
+msgid "CONTINUE SHOPPING"
+msgstr ""
+
+#: templates/products/checkout.html:30
+msgid "Have a coupon?"
+msgstr ""
+
+#: templates/products/checkout.html:30
+msgid "Click here to enter your code"
+msgstr ""
+
+#: templates/products/checkout.html:38
+msgid "Billing Details"
+msgstr ""
+
+#: templates/products/checkout.html:42
+msgid "First Name"
+msgstr ""
+
+#: templates/products/checkout.html:46
+msgid "Last Name"
+msgstr ""
+
+#: templates/products/checkout.html:51
+msgid "Company Name (Optional)"
+msgstr ""
+
+#: templates/products/checkout.html:57
+msgid "Street address"
+msgstr ""
+
+#: templates/products/checkout.html:58
+msgid "House number and Street name"
+msgstr ""
+
+#: templates/products/checkout.html:59
+msgid "Appartments, suite, unit etc ..."
+msgstr ""
+
+#: templates/products/checkout.html:63
+msgid "Town / City"
+msgstr ""
+
+#: templates/products/checkout.html:67
+msgid "State / County"
+msgstr ""
+
+#: templates/products/checkout.html:74
+msgid "Postcode / ZIP"
+msgstr ""
+
+#: templates/products/checkout.html:78 templates/shared/contact.html:87
+msgid "Phone"
+msgstr ""
+
+#: templates/products/checkout.html:83 templates/users/login.html:40
+msgid "Email address"
+msgstr ""
+
+#: templates/products/checkout.html:88
+msgid "Create an account?"
+msgstr ""
+
+#: templates/products/checkout.html:93
+msgid "Ship to a different address?"
+msgstr ""
+
+#: templates/products/checkout.html:96
+msgid "Order notes (optional)"
+msgstr ""
+
+#: templates/products/checkout.html:98
+msgid "Notes about your order, e.g. special notes for delivery"
+msgstr ""
+
+#: templates/products/checkout.html:103
+msgid "Your Order"
+msgstr ""
+
+#: templates/products/checkout.html:127
+msgid "Free shipping"
+msgstr ""
+
+#: templates/products/checkout.html:142
+msgid "Direct bank transfer"
+msgstr ""
+
+#: templates/products/checkout.html:148
+msgid ""
+"Make your payment directly into our bank account. Please use your Order ID "
+"as the payment reference. Your order will not be shipped until the funds "
+"have cleared in our account."
+msgstr ""
+
+#: templates/products/checkout.html:158
+msgid "Check payments"
+msgstr ""
+
+#: templates/products/checkout.html:164
+msgid ""
+"Ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque "
+"volutpat mattis eros. Nullam malesuada erat ut turpis."
+msgstr ""
+
+#: templates/products/checkout.html:174
+msgid "Cash on delivery"
+msgstr ""
+
+#: templates/products/checkout.html:180
+msgid ""
+"Quisque volutpat mattis eros. Lorem ipsum dolor sit amet, consectetuer "
+"adipiscing elit. Donec odio."
+msgstr ""
+
+#: templates/products/checkout.html:190
+msgid "What is PayPal?"
+msgstr ""
+
+#: templates/products/checkout.html:196 templates/users/faq.html:67
+#: templates/users/faq.html:82 templates/users/faq.html:130
+#: templates/users/faq.html:178 templates/users/faq.html:193
+msgid ""
+"Nullam malesuada erat ut turpis. Suspendisse urna nibh, viverra non, semper "
+"suscipit, posuere a, pede. Donec nec justo eget felis facilisis fermentum."
+msgstr ""
+
+#: templates/products/checkout.html:206
+msgid "Credit Card (Stripe)"
+msgstr ""
+
+#: templates/products/checkout.html:207
+msgid "payments cards"
+msgstr ""
+
+#: templates/products/checkout.html:213
+msgid ""
+"Donec nec justo eget felis facilisis fermentum. Lorem ipsum dolor sit amet, "
+"consectetuer adipiscing elit. Donec odio. Quisque volutpat mattis eros."
+msgstr ""
+
+#: templates/products/checkout.html:220
+msgid "Place Order"
+msgstr ""
+
+#: templates/products/checkout.html:221
+msgid "Proceed to Checkout"
+msgstr ""
+
+#: templates/products/product_detail.html:86
+msgid "Qty"
+msgstr ""
+
+#: templates/products/product_detail.html:94
+#: templates/products/product_detail.html:185
+#: templates/products/product_list.html:102 templates/shared/home.html:176
+#: templates/shared/home.html:301
+msgid "add to cart"
+msgstr ""
+
+#: templates/products/product_detail.html:97
+msgid "Add to Wishlist"
+msgstr ""
+
+#: templates/products/product_detail.html:98
+msgid "Add to Compare"
+msgstr ""
+
+#: templates/products/product_detail.html:104
+#: templates/products/product_list.html:169
+msgid "Category"
+msgstr ""
+
+#: templates/products/product_detail.html:110
+#: templates/products/product_list.html:256
+msgid "Brand"
+msgstr ""
+
+#: templates/products/product_detail.html:114
+msgid "Share"
+msgstr ""
+
+#: templates/products/product_detail.html:132
+msgid "Shipping & Returns"
+msgstr ""
+
+#: templates/products/product_detail.html:143
+msgid "Delivery & returns"
+msgstr ""
+
+#: templates/products/product_detail.html:144
+msgid "We deliver to over 100 countries around the world."
+msgstr ""
+
+#: templates/products/product_detail.html:151
+msgid "You May Also Like"
+msgstr ""
+
+#: templates/products/product_detail.html:169
+#: templates/products/product_list.html:75 templates/products/wishlist.html:108
+msgid "Out of Stock"
+msgstr ""
+
+#: templates/products/product_detail.html:171
+#: templates/products/product_list.html:73
+msgid "New"
+msgstr ""
+
+#: templates/products/product_detail.html:181
+#: templates/products/product_list.html:109 templates/shared/home.html:147
+#: templates/shared/home.html:272
+msgid "add to wishlist"
+msgstr ""
+
+#: templates/products/product_detail.html:182
+msgid "Quick view"
+msgstr ""
+
+#: templates/products/product_list.html:9
+#: templates/products/product_list.html:18
+msgid "List"
+msgstr ""
+
+#: templates/products/product_list.html:31
+msgid "Showing"
+msgstr ""
+
+#: templates/products/product_list.html:36
+msgid "Sort by"
+msgstr ""
+
+#: templates/products/product_list.html:39
+msgid "Most Popular"
+msgstr ""
+
+#: templates/products/product_list.html:40
+msgid "Most Rated"
+msgstr ""
+
+#: templates/products/product_list.html:41
+msgid "Date"
+msgstr ""
+
+#: templates/products/product_list.html:98
+msgid "quick view"
+msgstr ""
+
+#: templates/products/product_list.html:99
+msgid "compare"
+msgstr ""
+
+#: templates/products/product_list.html:135 templates/shared/home.html:180
+#: templates/shared/home.html:306
+msgid "No products found."
+msgstr ""
+
+#: templates/products/product_list.html:143
+msgid "Prev"
+msgstr ""
+
+#: templates/products/product_list.html:150
+msgid "Next"
+msgstr ""
+
+#: templates/products/product_list.html:161
+msgid "Filters"
+msgstr ""
+
+#: templates/products/product_list.html:162
+msgid "Clean All"
+msgstr ""
+
+#: templates/products/product_list.html:199
+msgid "Size"
+msgstr ""
+
+#: templates/products/product_list.html:228
+msgid "Colour"
+msgstr ""
+
+#: templates/products/product_list.html:292
+msgid "Price Range"
+msgstr ""
+
+#: templates/products/wishlist.html:9 templates/products/wishlist.html:18
+msgid "Wishlist"
+msgstr ""
+
+#: templates/products/wishlist.html:30
+msgid "Stock Status"
+msgstr ""
+
+#: templates/products/wishlist.html:50 templates/products/wishlist.html:82
+msgid "In stock"
+msgstr ""
+
+#: templates/products/wishlist.html:55
+msgid "Select Options"
+msgstr ""
+
+#: templates/products/wishlist.html:58
+msgid "First option"
+msgstr ""
+
+#: templates/products/wishlist.html:59
+msgid "Another option"
+msgstr ""
+
+#: templates/products/wishlist.html:60
+msgid "The best option"
+msgstr ""
+
+#: templates/products/wishlist.html:85
+msgid "Add to Cart"
+msgstr ""
+
+#: templates/products/wishlist.html:101
+msgid "Orange saddle lock front chain cross body bag"
+msgstr ""
+
+#: templates/products/wishlist.html:119
+msgid "Share on"
+msgstr ""
+
+#: templates/shared/about.html:11 templates/shared/contact.html:11
+#: templates/users/faq.html:9 templates/users/faq.html:17
+#: templates/users/login.html:11
+msgid "Pages"
+msgstr ""
+
+#: templates/shared/about.html:12 templates/shared/about.html:20
+msgid "About us"
+msgstr ""
+
+#: templates/shared/about.html:20
+msgid "Who we are"
+msgstr ""
+
+#: templates/shared/about.html:28
+msgid "Our Vision"
+msgstr ""
+
+#: templates/shared/about.html:29
+msgid ""
+"Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Phasellus "
+"hendrerit. Pellentesque aliquet nibh nec urna. In nisi neque, aliquet vel, "
+"dapibus id, mattis vel, nisi. Sed pretium, ligula sollicitudin laoreet "
+"viverra, tortor libero sodales leo, eget blandit nunc tortor eu nibh."
+msgstr ""
+
+#: templates/shared/about.html:32
+msgid "Our Mission"
+msgstr ""
+
+#: templates/shared/about.html:33
+msgid ""
+"Sed egestas, ante et vulputate volutpat, eros pede semper est, vitae luctus "
+"metus libero eu augue. Morbi purus libero, faucibus adipiscing, commodo "
+"quis, gravida id, est. Sed lectus. Praesent elementum hendrerit tortor. Sed "
+"semper lorem at felis."
+msgstr ""
+
+#: templates/shared/about.html:43
+msgid "Who We Are"
+msgstr ""
+
+#: templates/shared/about.html:44
+msgid ""
+"Pellentesque odio nisi, euismod pharetra a ultricies in diam. Sed arcu. Cras "
+"consequat"
+msgstr ""
+
+#: templates/shared/about.html:45
+msgid ""
+"Sed pretium, ligula sollicitudin laoreet viverra, tortor libero sodales leo, "
+"eget blandit nunc tortor eu nibh. Suspendisse potenti. Sed egestas, ante et "
+"vulputate volutpat, uctus metus libero eu augue."
+msgstr ""
+
+#: templates/shared/about.html:47
+msgid "VIEW OUR NEWS"
+msgstr ""
+
+#: templates/shared/about.html:65
+msgid "The world's premium design brands in one destination."
+msgstr ""
+
+#: templates/shared/about.html:66
+msgid ""
+"Phasellus hendrerit. Pellentesque aliquet nibh nec urna. In nisi neque, "
+"aliquet vel, dapibus id, mattis vel, nis"
+msgstr ""
+
+#: templates/shared/about.html:106
+msgid "Meet Our Team"
+msgstr ""
+
+#: templates/shared/about.html:143
+msgid "What Customer Say About Us"
+msgstr ""
+
+#: templates/shared/contact.html:12 templates/shared/contact.html:18
+msgid "Contact us"
+msgstr ""
+
+#: templates/shared/contact.html:18
+msgid "keep in touch with us"
+msgstr ""
+
+#: templates/shared/contact.html:26
+msgid "Contact Information"
+msgstr ""
+
+#: templates/shared/contact.html:27
+msgid ""
+"Vestibulum volutpat, lacus a ultrices sagittis, mi neque euismod dui, eu "
+"pulvinar nunc sapien ornare nisl. Phasellus pede arcu, dapibus eu, fermentum "
+"et, dapibus sed, urna."
+msgstr ""
+
+#: templates/shared/contact.html:31 templates/shared/contact.html:51
+msgid "The Office"
+msgstr ""
+
+#: templates/shared/contact.html:35
+msgid "70 Washington Square South New York, NY 10012, United States"
+msgstr ""
+
+#: templates/shared/contact.html:55
+msgid "Monday-Saturday"
+msgstr ""
+
+#: templates/shared/contact.html:55
+msgid "11am-7pm ET"
+msgstr ""
+
+#: templates/shared/contact.html:59
+msgid "Sunday"
+msgstr ""
+
+#: templates/shared/contact.html:59
+msgid "11am-6pm ET"
+msgstr ""
+
+#: templates/shared/contact.html:68
+msgid "Got Any Questions?"
+msgstr ""
+
+#: templates/shared/contact.html:69
+msgid "Use the form below to get in touch with the sales team"
+msgstr ""
+
+#: templates/shared/contact.html:75
+msgid "Full Name"
+msgstr ""
+
+#: templates/shared/contact.html:76
+msgid "Name"
+msgstr ""
+
+#: templates/shared/contact.html:86
+msgid "Phone Number"
+msgstr ""
+
+#: templates/shared/contact.html:99
+msgid "SUBMIT"
+msgstr ""
+
+#: templates/shared/contact.html:109
+msgid "Our Stores"
+msgstr ""
+
+#: templates/shared/contact.html:122
+msgid "Wall Street Plaza"
+msgstr ""
+
+#: templates/shared/contact.html:123 templates/shared/contact.html:146
+msgid "88 Pine St, New York, NY 10005, USA"
+msgstr ""
+
+#: templates/shared/contact.html:125 templates/shared/contact.html:148
+msgid "Store Hours"
+msgstr ""
+
+#: templates/shared/contact.html:126
+msgid "Monday - Saturday 11am to 7pm"
+msgstr ""
+
+#: templates/shared/contact.html:127
+msgid "Sunday 11am to 6pm"
+msgstr ""
+
+#: templates/shared/contact.html:128 templates/shared/contact.html:152
+msgid "View Map"
+msgstr ""
+
+#: templates/shared/contact.html:145
+msgid "One New York Plaza"
+msgstr ""
+
+#: templates/shared/contact.html:149
+msgid "Monday - Friday 9am to 8pm"
+msgstr ""
+
+#: templates/shared/contact.html:150
+msgid "Saturday - 9am to 2pm"
+msgstr ""
+
+#: templates/shared/contact.html:151
+msgid "Sunday - Closed"
+msgstr ""
+
+#: templates/shared/home.html:33
+msgid "SHOP NOW"
+msgstr ""
+
+#: templates/shared/home.html:60 templates/shared/home.html:200
+#: templates/shared/home.html:212 templates/shared/home.html:225
+#: templates/shared/home.html:235
+msgid "Shop Now"
+msgstr ""
+
+#: templates/shared/home.html:102
+msgid "Trendy Products"
+msgstr ""
+
+#: templates/shared/home.html:137 templates/shared/home.html:262
+msgid "NEW"
+msgstr ""
+
+#: templates/shared/home.html:189
+msgid "Shop by Categories"
+msgstr ""
+
+#: templates/shared/home.html:250
+msgid "Recent Arrivals"
+msgstr ""
+
+#: templates/shared/home.html:313
+msgid "View more products"
+msgstr ""
+
+#: templates/shared/home.html:328
+msgid "Payment & Delivery"
+msgstr ""
+
+#: templates/shared/home.html:329
+msgid "Free shipping for orders over $50"
+msgstr ""
+
+#: templates/shared/home.html:337
+msgid "Return & Refund"
+msgstr ""
+
+#: templates/shared/home.html:338
+#, python-format
+msgid "Free 100%% money back guarantee"
+msgstr ""
+
+#: templates/shared/home.html:346
+msgid "Quality Support"
+msgstr ""
+
+#: templates/shared/home.html:347
+msgid "Always online feedback 24/7"
+msgstr ""
+
+#: templates/shared/home.html:358
+msgid "From Our Blog"
+msgstr ""
+
+#: templates/shared/home.html:392
+msgid "Read More"
+msgstr ""
+
+#: templates/shared/home.html:397
+msgid "No blog posts yet."
+msgstr ""
+
+#: templates/shared/home.html:403
+msgid "View more articles"
+msgstr ""
+
+#: templates/shared/home.html:415
+#, python-format
+msgid "Sign Up & Get 10%% Off"
+msgstr ""
+
+#: templates/shared/home.html:416
+msgid "Molla presents the best in interior design"
+msgstr ""
+
+#: templates/shared/home.html:420 templates/users/login.html:121
+msgid "SIGN UP"
+msgstr ""
+
+#: templates/users/faq.html:9
+msgid "F.A.Q"
+msgstr ""
+
+#: templates/users/faq.html:18
+msgid "FAQ"
+msgstr ""
+
+#: templates/users/faq.html:25
+msgid "Shipping Information"
+msgstr ""
+
+#: templates/users/faq.html:31
+msgid "How will my parcel be delivered?"
+msgstr ""
+
+#: templates/users/faq.html:37 templates/users/faq.html:100
+#: templates/users/faq.html:148
+msgid ""
+"Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. "
+"Quisque volutpat mattis eros. Nullam malesuada erat ut turpis. Suspendisse "
+"urna nibh, viverra non, semper suscipit, posuere a, pede."
+msgstr ""
+
+#: templates/users/faq.html:46
+msgid "Do I pay for delivery?"
+msgstr ""
+
+#: templates/users/faq.html:52 templates/users/faq.html:115
+#: templates/users/faq.html:163
+msgid ""
+"Ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque "
+"volutpat mattis eros. Nullam malesuada erat ut turpis. Suspendisse urna "
+"nibh, viverra non, semper suscipit, posuere a, pede."
+msgstr ""
+
+#: templates/users/faq.html:61
+msgid "Will I be charged customs fees?"
+msgstr ""
+
+#: templates/users/faq.html:76
+msgid "My item has become faulty"
+msgstr ""
+
+#: templates/users/faq.html:88
+msgid "Orders and Returns"
+msgstr ""
+
+#: templates/users/faq.html:94
+msgid "Tracking my order"
+msgstr ""
+
+#: templates/users/faq.html:109
+msgid "I haven't received my order"
+msgstr ""
+
+#: templates/users/faq.html:124
+msgid "How can I return an item?"
+msgstr ""
+
+#: templates/users/faq.html:136
+msgid "Payments"
+msgstr ""
+
+#: templates/users/faq.html:142
+msgid "What payment types can I use?"
+msgstr ""
+
+#: templates/users/faq.html:157
+msgid "Can I pay by Gift Card?"
+msgstr ""
+
+#: templates/users/faq.html:172
+msgid "I can't make a payment"
+msgstr ""
+
+#: templates/users/faq.html:187
+msgid "Has my payment gone through?"
+msgstr ""
+
+#: templates/users/faq.html:207
+msgid "If You Have More Questions"
+msgstr ""
+
+#: templates/users/faq.html:208
+msgid "Quisque volutpat mattis eros"
+msgstr ""
+
+#: templates/users/faq.html:212
+msgid "CONTACT US"
+msgstr ""
+
+#: templates/users/login.html:25
+msgid "Sign In"
+msgstr ""
+
+#: templates/users/login.html:29
+msgid "Register"
+msgstr ""
+
+#: templates/users/login.html:46 templates/users/login.html:96
+msgid "Password"
+msgstr ""
+
+#: templates/users/login.html:57
+msgid "LOG IN"
+msgstr ""
+
+#: templates/users/login.html:62
+msgid "Remember Me"
+msgstr ""
+
+#: templates/users/login.html:64
+msgid "Forgot Your Password?"
+msgstr ""
+
+#: templates/users/login.html:69 templates/users/login.html:135
+msgid "or sign in with"
+msgstr ""
+
+#: templates/users/login.html:73 templates/users/login.html:139
+msgid "Login With Google"
+msgstr ""
+
+#: templates/users/login.html:78 templates/users/login.html:144
+msgid "Login With Facebook"
+msgstr ""
+
+#: templates/users/login.html:90
+msgid "Your email address"
+msgstr ""
+
+#: templates/users/login.html:102
+msgid "Confirm Password"
+msgstr ""
+
+#: templates/users/login.html:128
+msgid "I agree to the"
+msgstr ""
+
+#: templates/users/login.html:128
+msgid "privacy policy"
+msgstr ""
+
+#: users/apps.py:6 users/models.py:54
+msgid "Users"
+msgstr ""
+
+#: users/models.py:40
+msgid "Is staff"
+msgstr ""
+
+#: users/models.py:53
+msgid "User"
+msgstr ""
+
+#: users/views.py:32
+msgid "Verify your email"
+msgstr ""
+
+#: users/views.py:33
+msgid "Click the link to verify your account: "
+msgstr ""
+
+#: users/views.py:41
+msgid "We sent a confirmation link to your email. Please verify it."
+msgstr ""
